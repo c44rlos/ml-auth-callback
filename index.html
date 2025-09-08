@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Callback Mercado Livre</title>
+</head>
+<body>
+  <h1>Callback do Mercado Livre</h1>
+  <p>Se você chegou até aqui, o login foi feito!</p>
+
+  <script>
+    // Pega o parâmetro "code" da URL e mostra na tela
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("code");
+    if (code) {
+      document.body.innerHTML += "<p><b>Código OAuth:</b> " + code + "</p>";
+    }
+  </script>
+</body>
+</html>
